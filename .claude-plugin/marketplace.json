@@ -1,0 +1,14 @@
+{
+  "name": "ksamirdev",
+  "owner": {
+    "name": "Samir",
+    "url": "https://github.com/ksamirdev"
+  },
+  "plugins": [
+    {
+      "name": "notify",
+      "source": "./",
+      "description": "Smart notifications for Claude Code on your desktop!"
+    }
+  ]
+}

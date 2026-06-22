@@ -1,0 +1,19 @@
+{
+  "name": "notify",
+  "version": "1.0.0",
+  "description": "Smart notifications for Claude Code on your desktop!",
+  "author": {
+    "name": "Samir",
+    "url": "https://github.com/ksamirdev"
+  },
+  "homepage": "https://github.com/ksamirdev/claude-code-notify-plugin",
+  "repository": "https://github.com/ksamirdev/claude-code-notify-plugin",
+  "license": "MIT",
+  "keywords": [
+    "notification",
+    "alert",
+    "desktop",
+    "hooks",
+    "productivity"
+  ]
+}
